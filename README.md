@@ -1,16 +1,31 @@
-## Hi there 👋
+```text
+$ whoami
+viktor, 19, cybersecurity student
 
-<!--
-**viktor-in-the-wire/viktor-in-the-wire** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+$ cat focus.txt
+offensive security. building small versions of big systems
+until I understand how they work, and how they break.
 
-Here are some ideas to get you started:
+$ ./main-project --info
+RedAgent
+  a team of AI agents for pentesting and bug bounty work
+  planner -> parallel workers -> validator that demands proof
+  scope enforced by code, not by trusting the model
+  runs on a normal AI subscription, no API key
+  status: in development, tested weekly on my own labs
+  -> github.com/viktor-in-the-wire/RedAgent
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+$ ls other-projects/
+drone-link-lab/  tiny-language-model/  network-packet-crafting/
+familyguy-ctf/   aurum-app/
+
+$ cat rules.txt
+build it to understand it
+proof over claims
+only test what I own or have permission to test
+
+$ status
+open to internships and entry-level offensive security roles
+
+$ _
+```
